@@ -646,7 +646,7 @@ const Requerimientos = (() => { //Note: this search the nothe what u wrote.
         }
 
         /** Selects the uncolored vertex with highest saturation, breaking ties by degree. */
-        function selectVertex(colors) {
+        function selectVertex(colors) { //Note: Create the new colors for no repeat
             let selected = null;
             let highestSaturation = -1;
             let highestDegree = -1;
@@ -699,7 +699,7 @@ const Requerimientos = (() => { //Note: this search the nothe what u wrote.
         const colors = new Map();
 
         /** Explores only colorings that can improve the current valid upper bound. */
-        function backtrack(usedColorCount) {
+        function backtrack(usedColorCount) {// note: 
             if (usedColorCount >= bestColorCount) return;
 
             if (colors.size === nodeIds.length) {
@@ -805,7 +805,7 @@ const Requerimientos = (() => { //Note: this search the nothe what u wrote.
      * What does it receive?: A file object.
      * What does it do?: Reads the file, parses it using TxtTranslator, and loads it into the Editor.
      */
-    function importGraphFromTxt(file) {
+    function importGraphFromTxt(file) { //Note: that thins convet to txt the graph
         const reader = new FileReader();
 
         reader.onload = (e) => {
